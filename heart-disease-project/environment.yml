@@ -1,0 +1,12 @@
+name: heart-disease-project
+channels:
+  - defaults
+dependencies:
+  - python=3.9
+  - ipykernel
+  - jupyter
+  - matplotlib
+  - numpy
+  - pandas
+  - scikit-learn
+  - seaborn
